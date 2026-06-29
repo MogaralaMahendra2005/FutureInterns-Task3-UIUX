@@ -1,21 +1,17 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# ⚡ PixelPulse CRM
 
-# ☕ Brew and Beans - AI Studio App
+A modern B2B SaaS client management dashboard built with React and TypeScript.
 
-A modern React + TypeScript application built using Google AI Studio and Gemini AI.
+## 🌐 Live Demo / Deployment
 
-## 🌐 Live Demo
+## ✨ Features
+- 🎯 Visual lead pipeline (Kanban)
+- 👥 Client management & deep profiles
+- ✅ Task tracker & follow-up reminders
+- 📈 Analytics & MRR tracking
+- 🎨 Dynamic avatar generation
 
-App URL:
-https://your-app-name.vercel.app
-
-## Run Locally
-
-**Prerequisites:** Node.js
-
-### 1. Install dependencies
-
+## 🚀 Run Locally
+Install packages:
 ```bash
 npm install
