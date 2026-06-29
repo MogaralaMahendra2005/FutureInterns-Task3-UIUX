@@ -2,19 +2,20 @@
 <img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
 </div>
 
-# Run and deploy your AI Studio app
+# ☕ Brew and Beans - AI Studio App
 
-This contains everything you need to run your app locally.
+A modern React + TypeScript application built using Google AI Studio and Gemini AI.
 
-View your app in AI Studio: https://ai.studio/apps/167c702c-3e54-4c46-b5bf-2e260ab23a58
+## 🌐 Live Demo
+
+App URL:
+https://your-app-name.vercel.app
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+**Prerequisites:** Node.js
 
+### 1. Install dependencies
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
